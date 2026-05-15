@@ -1,0 +1,20 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="320" fill="#F8F5EE"/>
+<circle cx="170" cy="160" r="82" fill="#D98B2B"/>
+<path d="M102 125C132 98 198 98 232 125" stroke="#F7C46C" stroke-width="14" stroke-linecap="round"/>
+<path d="M92 165C132 135 205 135 245 165" stroke="#F7C46C" stroke-width="14" stroke-linecap="round"/>
+<path d="M102 205C138 178 202 178 232 205" stroke="#F7C46C" stroke-width="14" stroke-linecap="round"/>
+<path d="M55 105C118 38 252 38 315 105" stroke="#12314F" stroke-width="10" stroke-linecap="round"/>
+<g transform="translate(255 115)">
+<rect x="30" y="70" width="70" height="12" rx="4" fill="#7A7A7A"/>
+<rect x="60" y="0" width="10" height="80" fill="#7A7A7A"/>
+<rect x="18" y="14" width="94" height="6" rx="3" fill="#7A7A7A"/>
+<line x1="25" y1="20" x2="5" y2="50" stroke="#7A7A7A" stroke-width="3"/>
+<line x1="105" y1="20" x2="125" y2="50" stroke="#7A7A7A" stroke-width="3"/>
+<path d="M0 52C8 42 22 42 30 52C22 62 8 62 0 52Z" fill="#BFC7CF"/>
+<path d="M100 52C108 42 122 42 130 52C122 62 108 62 100 52Z" fill="#BFC7CF"/>
+</g>
+<text x="420" y="145" font-family="Georgia, serif" font-size="88" font-weight="700" fill="#12314F">JUPITER</text>
+<text x="425" y="220" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="3" fill="#D4A046">LAW CENTER</text>
+<text x="425" y="270" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="500" letter-spacing="4" fill="#555555">GUIDANCE • EXPERIENCE • RESULTS</text>
+</svg>
